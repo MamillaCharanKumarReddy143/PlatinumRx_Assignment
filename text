@@ -1,0 +1,32 @@
+
+## Part A: Hotel Management System
+- Q1: Last booked room per user
+- Q2: Total billing for November 2021
+- Q3: Bills > 1000 in October 2021
+- Q4: Most/Least ordered items per month
+- Q5: Second highest bill per month
+
+## Part B: Clinic Management System
+- Q1: Revenue by sales channel
+- Q2: Top 10 customers
+- Q3: Monthly profit/loss analysis
+- Q4: Most profitable clinic per city
+- Q5: 2nd least profitable clinic per state
+
+## Part C: Spreadsheet Analysis
+- VLOOKUP to populate ticket_created_at
+- Helper columns for same-day analysis
+- Pivot tables for outlet-wise counting
+
+## Part D: Python
+- Time Converter: Convert minutes to "X hrs Y minutes"
+- Remove Duplicates: Remove duplicate characters from string
+
+## How to Test SQL
+1. Go to https://sqliteonline.com/
+2. Copy content from 01_Hotel_Schema_Setup.sql
+3. Run it, then test queries from 02_Hotel_Queries.sql
+
+## Submission
+**GitHub:** [Your GitHub Link]
+**Spreadsheet:** [Your Google Sheets Link]
